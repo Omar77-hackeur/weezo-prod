@@ -1,0 +1,95 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Subtle entrance animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 600ms ease forwards; }
+
+/* Glass overlay for hero */
+.glass-hero {
+  background: linear-gradient(180deg, rgba(0,0,0,0.48), rgba(0,0,0,0.3));
+}
+
+/* Slight card lift on hover already done by Tailwind classes; add subtle tilt */
+.tilt-hover { transform-origin: center; transition: transform 350ms ease; }
+.tilt-hover:hover { transform: perspective(800px) rotateX(2deg) rotateY(-2deg) scale(1.02); }
+
+/* Lightbox z-index safety */
+.lightbox { z-index: 60; }
+
+/* Navbar polish */
+.navbar-link {
+  transition: color 200ms ease, text-decoration 200ms ease;
+}
+.navbar-gradient {
+  background: linear-gradient(90deg, rgba(239,68,68,0.95) 0%, rgba(239,68,68,0.85) 40%, rgba(244,63,94,0.85) 100%);
+}
+.hero-overlay { background: linear-gradient(180deg, rgba(0,0,0,0.7), rgba(0,0,0,0.25)); }
+
+/* Make CTA stand out on navbar */
+.nav-cta { box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+
+/* Global fade-in effect for the whole site */
+@keyframes fadeInSite {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.site-fade {
+  animation: fadeInSite 600ms cubic-bezier(.2,.8,.2,1) both;
+}
+
+/* More prominent navbar CTA */
+.nav-cta {
+  background: linear-gradient(90deg,#ef4444,#f43f5e);
+  color: white !important;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 8px 30px rgba(244,63,94,0.18);
+  transform: translateZ(0);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.nav-cta:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 40px rgba(244,63,94,0.22); }
+
